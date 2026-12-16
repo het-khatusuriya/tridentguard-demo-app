@@ -7,7 +7,8 @@
     "lodash": "4.17.15",
     "axios": "0.21.1",
     "minimist": "1.2.5",
-    "loadsh": "0.0.4"
+    "loadsh": "0.0.4",
+    "node-sass": "4.14.1"
   },
   "devDependencies": {
     "jest": "27.0.0"
